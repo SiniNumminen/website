@@ -16,7 +16,7 @@ script: [post.js]
 
 Kirjoitin puheeni ennen esitystä ja julkaisen sen tässä blogissa. Esitys nauhoitettiin ja sen voi myöhemmin katsoa Youtubesta.
 
-Esityskalvoni voi ladata [täältä](http://sininumminen.fi/assets/documents/numminen_20201118.pdf){:target="_ blank}.
+Esityskalvoni voi ladata [täältä](http://sininumminen.fi/assets/documents/numminen_20261118.pdf){:target="_ blank}.
 
 
 {% imager 20261118_01.jpg|centre|90% %}

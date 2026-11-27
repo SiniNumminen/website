@@ -73,7 +73,7 @@ permalink: /Publications/
 
 ## Presentations
 
-* {% imager 20261118_01.jpg|left|40% %} Vaikeasti tunnistettava energiaköyhyys - Numminen, S. (18 November, 2026).  [Energianeuvonnan vuosipäivä](https://www.motiva.fi/tapahtumat/energianeuvonnan-vuosipaiva/){:target="_ blank"}. Motiva. Kalvot voi ladata [täältä](http://sininumminen.fi/assets/documents/numminen_20201118.pdf). Webinaarin tallenne tulee löytymään Youtubesta.
+* {% imager 20261118_01.jpg|left|40% %} Vaikeasti tunnistettava energiaköyhyys - Numminen, S. (18 November, 2026).  [Energianeuvonnan vuosipäivä](https://www.motiva.fi/tapahtumat/energianeuvonnan-vuosipaiva/){:target="_ blank"}. Motiva. Kalvot voi ladata [täältä](http://sininumminen.fi/assets/documents/numminen_20261118.pdf). Webinaarin tallenne tulee löytymään Youtubesta.
 
 <div style="clear:both;"></div>
 <br>
