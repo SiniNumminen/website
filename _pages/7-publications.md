@@ -28,11 +28,11 @@ permalink: /Publications/
 
 ## Papers
 
-* [Moving homes and energy poverty: residents’ concerns, capabilities and responses](https://doi.org/10.5334/bc.868) - Jalas, M., Rinkinen, J., Numminen, S. & Valkealahti, E. (2026). Buildings and Cities,  https://doi.org/10.5334/bc.868
+* [Moving homes and energy poverty: residents’ concerns, capabilities and responses](https://doi.org/10.5334/bc.868){:target="_ blank"} - Jalas, M., Rinkinen, J., Numminen, S. & Valkealahti, E. (2026). Buildings &  Cities,  https://doi.org/10.5334/bc.868
 
-* [Radical decommodification for sufficiency? Exploring public support for Universal Basic Services in Finland](https://doi.org/10.1332/27528499Y2026D000000099)- Greselin, A., Hirvilammi, T. & Numminen, S. (2026) https://doi.org/10.1332/27528499Y2026D000000099 
+* [Radical decommodification for sufficiency? Exploring public support for Universal Basic Services in Finland](https://doi.org/10.1332/27528499Y2026D000000099){:target="_ blank"} - Greselin, A., Hirvilammi, T. & Numminen, S. (2026) https://doi.org/10.1332/27528499Y2026D000000099
 
-* Under peer-review: [Crouching energy poverty, hidden heating costs: Applying energy poverty measurement in a Nordic country](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6429611){:target="_ blank"}. Numminen, S., Karhinen, S. & Ferreira, E. (2026). Pre-print. SSRN, https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6429611
+* Under peer-review: [Crouching energy poverty, hidden heating costs: Applying energy poverty measurement in a Nordic country](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6429611){:target="_ blank"}. - Numminen, S., Karhinen, S. & Ferreira, E. (2026). Pre-print. SSRN, https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6429611
 
 * [Shifting toward dynamic pricing of electricity : What did we learn from the 2021–2024 energy crises?](https://doi.org/10.1016/j.segy.2025.100210){:target="_ blank"} - Numminen, S., Jalas, M., Ruggiero, S and Värä, A. (2025). Smart Energy, https://doi.org/10.1016/j.segy.2025.100210
 
@@ -72,6 +72,12 @@ permalink: /Publications/
 * [Reliability and sustainability analyses of frugal solar photovoltaic micro-grid systems in emerging markets]( https://aaltodoc.aalto.fi/handle/123456789/37842){:target="_ blank"}. Numminen, S. (2019). Aalto University publication series DOCTORAL DISSERTATIONS, 71/2019. ISBN: 978-952-60-8513-5 (electronic), 978-952-60-8512-8 (printed). Date of defense: 10 June, 2019.
 
 ## Presentations
+
+* {% imager 20261118_01.jpg|left|40% %} Vaikeasti tunnistettava energiaköyhyys - Numminen, S. (18 November, 2026).  [Energianeuvonnan vuosipäivä](https://www.motiva.fi/tapahtumat/energianeuvonnan-vuosipaiva/){:target="_ blank"}. Motiva. Kalvot voi ladata [täältä](http://sininumminen.fi/assets/documents/numminen_20201118.pdf). Webinaarin tallenne tulee löytymään Youtubesta.
+
+<div style="clear:both;"></div>
+<br>
+<div style="clear:both;"></div>
 
 * {% imager front8.png|left|40% %} Kun asunnossa on liian kylmä tai liian kuuma, tai energia maksaa liikaa – Arvioita energiaköyhyyden syistä - Numminen, S. (28 October, 2025).  [Hiilineutraali-webinaari: Energiaköyhyys kaupungeissa ja maaseudulla Suomessa](https://hiilineutraalisuomi.syke.fi/hiilineutraali-webinaari-energiakoyhyys-kaupungeissa-ja-maaseudulla-suomessa-ti-28-10-klo-15-16/){:target="_ blank"}. Suomen Ympäristökeskus. Webinaarin tallenne myös ylläolevasta linkistä.
 

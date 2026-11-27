@@ -1,4 +1,4 @@
-I"{*<div class="postlist" itemscope="itemscope" itemtype="http://schema.org/Blog">
+I"�-<div class="postlist" itemscope="itemscope" itemtype="http://schema.org/Blog">
   <div class="row title-description">
     <p><img style="float: left; width: 100%; margin-right: 2%" class="img-responsive" src="/assets/images/posts/energyusersrow.jpg" /></p>
     <div style="clear:both;">
@@ -12,6 +12,30 @@
         <p>
 </p>
         <div class="row content">
+
+          <div class="wrap">
+            <div class="time-and-count-comments" datetime="2026-11-24">
+              <time class="time">
+
+
+
+
+
+November
+  
+24,
+2026
+
+</time>
+
+            </div>
+            <div class="url">
+              <h1>
+<a href="http://localhost:4000/blog/esitys-vaikeasti-tunnistettava-energiakoyhyys/">Esitykseni energianeuvonnan seminaarissa: Vaikeasti tunnistettava energiaköyhyys</a>
+</h1>
+              <p class="excerpted">Sain mahdollisuuden kertoa tutkimuksestani energianeuvonnan seminaarissa. Kerroin järjestöjen tekemästä kohtaavasta työstä, puun loppumisesta ja sähköjen katkaisemisista, kun ihmisellä ei ole ollut varaa maksaa sähkölaskua. Sote-alan järjestöt…<a href="http://localhost:4000/blog/esitys-vaikeasti-tunnistettava-energiakoyhyys/" class="continue"></a></p>
+            </div>
+          </div>
 
           <div class="wrap">
             <div class="time-and-count-comments" datetime="2026-03-23">
