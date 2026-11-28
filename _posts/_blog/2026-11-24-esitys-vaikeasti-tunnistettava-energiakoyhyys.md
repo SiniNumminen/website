@@ -143,26 +143,18 @@ Näytän vielä vielä yhden järjestötyöntekijän kommentin. Hän sanoi, ett�
 
 Lopuksi johtopäätöksiä ja suosituksia.
 
-• Pohjoisessa maassa tietty määrä lämmitysenergiaa on perustarve, joista ei voi tinkiä ihmisten tervey-
-den ja hyvinvoinnin sekä rakennusten kunnon vuoksi.
+• Pohjoisessa maassa tietty määrä lämmitysenergiaa on perustarve, joista ei voi tinkiä ihmisten terveyden ja hyvinvoinnin sekä rakennusten kunnon vuoksi.
 
-• Energianeuvontaa tehdään päivittäin kohtaavassa työssä laajasti mm. kolmannella sektorilla, sosiaali-
-työssä, kunnissa ja yrityksissä. He ovat keskeisessä roolissa energiaköyhyydestä kärsivien suomalaisten
-auttamisessa. Asumiseen ja energiaan liittyvät ongelmat tuottavat monelle häpeää, ja ne käyvät usein
-esiin epäsuorasti ja vasta luottamuksellisessa ja arvostavassa asiakaskohtaamistilanteessa.
+• Energianeuvontaa tehdään päivittäin kohtaavassa työssä laajasti mm. kolmannella sektorilla, sosiaalityössä, kunnissa ja yrityksissä. He ovat keskeisessä roolissa energiaköyhyydestä kärsivien suomalaisten auttamisessa. Asumiseen ja energiaan liittyvät ongelmat tuottavat monelle häpeää, ja ne käyvät usein esiin epäsuorasti ja vasta luottamuksellisessa ja arvostavassa asiakaskohtaamistilanteessa.
 
 • Energianeuvontaa tulee vahvasti kehittää tällaista kohtaavaa työtä tukevaksi.
 
-• Riittävän resursoinnin lisäksi tulee varmistaa työntekijöiden tietotaso esim. kuluttajien oikeuksista
-ja sähkömarkkinalaista. Sähköjen talvikatkaisukielto ja käsitys toimitusvelvollisuudesta ei esimerkiksi
+• Riittävän resursoinnin lisäksi tulee varmistaa työntekijöiden tietotaso esim. kuluttajien oikeuksista ja sähkömarkkinalaista. Sähköjen talvikatkaisukielto ja käsitys toimitusvelvollisuudesta ei esimerkiksi
 ole laajasti tiedossa.
 
-• Sähköyhtiöiden ja perintäyhtiöiden käytänteiden ja toimien laillisuus sähkösopimusrikkomustilanteissa
-olisi syytä käydä selvityshenkilön toimesta läpi ja tarvittaessa lakimuutoksiin olisi ryhdyttävä. Haavoit-
-tuvimmat kuluttajaryhmät tulee suojella sähköjen katkaisulta.
+• Sähköyhtiöiden ja perintäyhtiöiden käytänteiden ja toimien laillisuus sähkösopimusrikkomustilanteissa olisi syytä käydä selvityshenkilön toimesta läpi ja tarvittaessa lakimuutoksiin olisi ryhdyttävä. Haavoittuvimmat kuluttajaryhmät tulee suojella sähköjen katkaisulta.
 
-• Kaikessa asumis-, sosiaali ja energiamarkkinapoliittisessa päätöksenteossa tulisi arvioida, miten ne
-vaikuttavat energiahaavoittuviin suomalaisiin.
+• Kaikessa asumis-, sosiaali- ja energiamarkkinapoliittisessa päätöksenteossa tulisi arvioida, miten ne vaikuttavat energiahaavoittuviin suomalaisiin.
 
 • Energiaköyhyyden vähentäminen tulee ottaa kansalliseksi strategiaksi.
 
