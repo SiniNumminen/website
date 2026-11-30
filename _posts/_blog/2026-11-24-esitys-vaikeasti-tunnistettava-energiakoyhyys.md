@@ -12,9 +12,9 @@ excerpted: |
 # Does not change and does not remove 'script' variables
 script: [post.js]
 ---
-<i>Sain mahdollisuuden kertoa tutkimuksestani [Energianeuvonnan seminaarissa 18.11.2026](https://www.motiva.fi/tapahtumat/energianeuvonnan-vuosipaiva/){:target="_ blank}, jonka järjesti Motiva, Hakaniemessä, Helsingissä. Kerroin järjestöjen tekemästä kohtaavasta työstä, puun loppumisesta ja sähköjen katkaisemisista, kun ihmisellä ei ole ollut varaa maksaa sähkölaskua. Sote-alan järjestöt ovat ratkaisevassa asemassa monen vähävaraisen ja syrjäytetyn auttamisessa erilaisten energiahaasteiden kanssa. Järjestötyöntekijät raportoivat muun muassa sitä, että sähköyhtiöihin ja sähkösopimuksiin liittyvät ongelmat ovat kolminkertaistuneet hintakriisistä lähtien. Ja näiltä järjestöiltä ollaan nyt leikkaamassa. Lopuksi esitän politiikkasuosituksia.</i>
+<i>Sain mahdollisuuden kertoa tutkimuksestani [Energianeuvonnan seminaarissa 18.11.2026](https://www.motiva.fi/tapahtuma-aineistot/tapahtuma-aineistot-kuluttajat/18-11-2026-energianeuvonnan-vuosipaiva/){:target="_ blank}, jonka järjesti Motiva, Hakaniemessä, Helsingissä. Kerroin järjestöjen tekemästä kohtaavasta työstä, puun loppumisesta ja sähköjen katkaisemisista, kun ihmisellä ei ole ollut varaa maksaa sähkölaskua. Sote-alan järjestöt ovat ratkaisevassa asemassa monen vähävaraisen ja syrjäytetyn auttamisessa erilaisten energiahaasteiden kanssa. Järjestötyöntekijät raportoivat muun muassa sitä, että sähköyhtiöihin ja sähkösopimuksiin liittyvät ongelmat ovat kolminkertaistuneet hintakriisistä lähtien. Ja näiltä järjestöiltä ollaan nyt leikkaamassa. Lopuksi esitän politiikkasuosituksia.</i>
 
-Kirjoitin puheeni ennen esitystä ja julkaisen sen tässä blogissa. Esitys nauhoitettiin ja sen voi myöhemmin katsoa Youtubesta.
+Kirjoitin puheeni ennen esitystä ja julkaisen sen tässä blogissa. Esitys nauhoitettiin ja se on katsottavissa [Motivan sivuilta](https://www.motiva.fi/tapahtuma-aineistot/tapahtuma-aineistot-kuluttajat/18-11-2026-energianeuvonnan-vuosipaiva/){:target="_ blank} joulukuun 2026 puoleen väliin saakka.
 
 Esityskalvoni voi ladata [täältä](http://sininumminen.fi/assets/documents/numminen_20261118.pdf){:target="_ blank}.
 
